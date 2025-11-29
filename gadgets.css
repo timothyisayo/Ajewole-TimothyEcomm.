@@ -1,0 +1,226 @@
+:root {
+  --brand: #ff5a00;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --bg: #ffffff;
+  --card: #ffffff;
+
+  --shadow: 0 8px 32px rgba(0,0,0,0.08), 0 2px 10px rgba(0,0,0,0.06);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px; --s6: 24px; --s7: 32px; --s8: 40px;
+}
+
+/* Hero banner */
+.hero-banner {
+  text-align: center;
+  padding: var(--s8) var(--s4);
+  background: linear-gradient(135deg, #ff5a00 0%, #ff8c42 100%);
+  color: #fff;
+}
+.hero-banner h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin: 0 0 var(--s3);
+}
+.hero-banner p {
+  font-size: 1.1rem;
+  color: #fff;
+  opacity: 0.9;
+}
+
+/* Filter bar */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+  max-width: 1200px;
+  margin: var(--s6) auto;
+  padding: var(--s4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+.chip {
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.chip:hover {
+  background: var(--brand);
+  color: #fff;
+}
+.price-range, .sort {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.price-range input[type="range"] {
+  width: 200px;
+}
+.sort select {
+  padding: var(--s2);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+/* Featured carousel */
+.featured {
+  max-width: 1200px;
+  margin: var(--s6) auto;
+  padding: var(--s4);
+}
+.featured h2 {
+  font-size: 1.6rem;
+  margin-bottom: var(--s4);
+}
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+.carousel .slide {
+  display: none;
+}
+.carousel .slide img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* Deals grid */
+.deals {
+  max-width: 1200px;
+  margin: var(--s6) auto;
+  padding: var(--s4);
+}
+.deals-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: var(--s4);
+}
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--s4);
+}
+.product-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow);
+  padding: var(--s4);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--s3);
+}
+.product-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: var(--s2) 0;
+}
+.price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--brand);
+  margin-bottom: var(--s3);
+}
+.discount {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #dc2626;
+  margin-left: var(--s2);
+}
+.actions {
+  display: flex;
+  gap: var(--s3);
+  justify-content: center;
+}
+
+/* Trust badges */
+.trust {
+  max-width: 1200px;
+  margin: var(--s6) auto;
+  text-align: center;
+}
+.trust h2 {
+  font-size: 1.4rem;
+  margin-bottom: var(--s4);
+}
+.trust-grid {
+  display: flex;
+  justify-content: center;
+  gap: var(--s4);
+}
+.trust-card {
+  background: #f9fafb;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--s4) var(--s6);
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Newsletter */
+.newsletter {
+  max-width: 600px;
+  margin: var(--s6) auto;
+  text-align: center;
+}
+.newsletter h2 {
+  font-size: 1.3rem;
+  margin-bottom: var(--s3);
+}
+.newsletter form {
+  display: flex;
+  gap: var(--s3);
+  justify-content: center;
+}
+.newsletter input {
+  padding: var(--s2) var(--s3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  flex: 1;
+}
+.newsletter button {
+  padding: var(--s2) var(--s4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .trust-grid {
+    flex-direction: column;
+    gap: var(--s3);
+  }
+  .newsletter form {
+    flex-direction: column;
+  }
+}

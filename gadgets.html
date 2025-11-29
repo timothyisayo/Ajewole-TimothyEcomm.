@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gadgets — MoyinTrades</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="homee.css" />
+  <link rel="stylesheet" href="gadgets.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" role="navigation" aria-label="Main menu">
+    <div class="navbar-container">
+      <div class="navbar-left">
+        <span class="brand"><a href="index.html">Moyin-Trades</a></span>
+      </div>
+      <div class="navbar-right">
+        <a href="wishlist.html" class="nav-icon" aria-label="Wishlist">❤️ <span id="wish-count">0</span></a>
+        <a href="cart.html" class="nav-icon" aria-label="Cart">🛒 <span id="cart-count">0</span></a>
+        <a href="wallet.html" class="nav-icon" aria-label="Wallet">💳</a>
+        <div class="profile-menu">
+          <button class="profile-toggle" aria-haspopup="true" aria-expanded="false">👤</button>
+          <div class="dropdown" hidden>
+            <strong>Ajewole</strong><br />
+            <small>ajewoletimothymtu@gmail.com</small>
+            <ul>
+              <li><a href="seller.html">Become a Seller</a></li>
+              <li><a href="orders.html">Your Orders</a></li>
+              <li><a href="wishlist.html">Saved Items</a></li>
+              <li><a href="wallet.html">Wallet</a></li>
+              <li><a href="account.html">Your Account</a></li>
+              <li><a href="help.html">Help / FAQ</a></li>
+              <li><a href="signout.html">Sign Out</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-banner">
+    <h1 id="typewriter"></h1>
+    <p>Compare gadgets from 100s of sellers and grab the best deals.</p>
+  </header>
+
+  <!-- Filter Bar -->
+  <section class="filters">
+    <div class="chip">📱 Smartphones</div>
+    <div class="chip">🎧 Audio</div>
+    <div class="chip">⌚ Wearables</div>
+    <div class="chip">🔌 Accessories</div>
+    <div class="chip">💻 Laptops</div>
+    <div class="price-range">
+      <label for="price-range">Price Range</label>
+      <input id="price-range" type="range" min="5000" max="100000" step="5000" />
+    </div>
+    <div class="sort">
+      <label for="sort">Sort By</label>
+      <select id="sort">
+        <option>Best Deals</option>
+        <option>Lowest Price</option>
+        <option>Highest Rated</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- Featured Carousel -->
+  <section class="featured">
+    <h2>🔥 Featured Gadgets</h2>
+    <div class="carousel">
+      <div class="slide"><img src="assets/gadget-phone.jpg" alt="Smartphone X"></div>
+      <div class="slide"><img src="assets/gadget-earbuds.jpg" alt="Wireless Earbuds"></div>
+      <div class="slide"><img src="assets/gadget-watch.jpg" alt="Smartwatch Pro"></div>
+    </div>
+  </section>
+
+  <!-- Gadget Grid -->
+  <section class="deals">
+    <div class="deals-header">
+      <h2>Top Gadget Picks</h2>
+      <a href="#" class="explore">View all</a>
+    </div>
+    <div class="deals-grid">
+      <div class="product-card">
+        <img src="assets/gadget-phone.jpg" alt="Smartphone X">
+        <h3>Smartphone X</h3>
+        <p class="price">₦85,000 <span class="discount">-12%</span></p>
+        <div class="actions">
+          <button class="btn btn-primary">Add to Cart 🛒</button>
+          <button class="btn btn-secondary">Add to Wishlist ❤️</button>
+        </div>
+      </div>
+      <!-- Add more product cards here -->
+    </div>
+  </section>
+
+  <!-- Trust Badges -->
+  <section class="trust">
+    <h2>Why Shop Gadgets With Us?</h2>
+    <div class="trust-grid">
+      <div class="trust-card">🔒 Secure Checkout</div>
+      <div class="trust-card">⚡ Fast Delivery</div>
+      <div class="trust-card">⭐ Verified Sellers</div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>Stay Ahead of Gadget Trends</h2>
+    <form>
+      <input type="email" placeholder="Enter your email" required />
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2025 Moyin Trades. All rights reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="gadgets.js"></script>
+</body>
+</html>
